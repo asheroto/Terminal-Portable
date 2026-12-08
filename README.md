@@ -1,3 +1,11 @@
+[![GitHub Downloads - All Releases](https://img.shields.io/github/downloads/asheroto/Terminal-Portable/total?label=release%20downloads)](https://github.com/asheroto/Terminal-Portable/releases)
+[![Release](https://img.shields.io/github/v/release/asheroto/Terminal-Portable)](https://github.com/asheroto/Terminal-Portable/releases)
+[![GitHub Release Date - Published_At](https://img.shields.io/github/release-date/asheroto/Terminal-Portable)](https://github.com/asheroto/Terminal-Portable/releases)
+
+[![GitHub Sponsor](https://img.shields.io/github/sponsors/asheroto?label=Sponsor&logo=GitHub)](https://github.com/sponsors/asheroto?frequency=one-time&sponsor=asheroto)
+<a href="https://ko-fi.com/asheroto"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Ko-Fi Button" height="20px"></a>
+<a href="https://www.buymeacoffee.com/asheroto"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="40px"></a>
+
 # Windows Terminal Portable
 
 [Windows Terminal](https://github.com/microsoft/terminal) portable edition. It is identical to the [release by Microsoft](https://github.com/microsoft/terminal/releases), just in one quick and easy EXE.
